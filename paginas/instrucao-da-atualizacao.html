@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InfoRadio Cobol 3.8</title>
+  <meta name="description" content="Backup e atualização do InfoRadio, do YMNFCOM, dos Schemas e dos arquivos de apoio, na ordem correta.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../assets/img/Icone%20do%20InfoRadio.ico" type="image/x-icon">
+  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('inforadio-leia-me-tema')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#09090b':'#ffffff')})();</script>
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script src="../assets/js/indice-busca.js" defer></script>
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+  <!-- Inicio do Navbar -->
+  <header class="site-header" data-inert-on-menu>
+    <div class="site-header__inner">
+      <button class="btn btn--ghost btn--icon menu-toggle" type="button" data-sidebar-open aria-controls="sidebar" aria-expanded="false" aria-label="Abrir menu de navegação">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+      <a class="brand" href="../index.html" aria-label="InfoRadio — Leia-me 3.8.154, página inicial">
+        <span class="brand__mark brand__mark--logo"><img src="../assets/img/logo-inforadio.png" alt="" width="28" height="28"></span>
+        <span class="brand__name">InfoRadio</span>
+      </a>
+      <div class="site-header__actions">
+        <button class="search-trigger" type="button" data-search-open aria-haspopup="dialog" aria-controls="search-dialog" aria-keyshortcuts="Control+K /" aria-label="Buscar na documentação">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="search-trigger__label">Buscar na documentação…</span>
+          <kbd data-shortcut>Ctrl K</kbd>
+        </button>
+        <button class="btn btn--ghost btn--icon theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Tema escuro" title="Mudar para o tema escuro">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- Fim do Navbar -->
+
+  <div class="shell">
+    <!-- Inicio da tela de Sumario/Sidebar e Menu Hamburguer -->
+    <aside id="sidebar" class="sidebar" aria-label="Navegação da documentação">
+      <div class="sidebar__header">
+        <a class="brand" href="../index.html">
+          <span class="brand__mark brand__mark--logo"><img src="../assets/img/logo-inforadio.png" alt="" width="28" height="28"></span>
+          <span class="brand__name">InfoRadio</span>
+        </a>
+        <button class="btn btn--ghost btn--icon" type="button" data-sidebar-close aria-label="Fechar menu de navegação">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="sidebar__scroll">
+        <nav aria-label="Sumário">
+          <ul class="sidenav__list">
+            <li><a class="sidenav__link" href="../index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Início</span></a></li>
+          </ul>
+          <p class="sidenav__title">Sumário</p>
+          <ul class="sidenav__list">
+            <li><a class="sidenav__link" href="instrucao-da-atualizacao.html" aria-current="page"><span class="sidenav__num">1.</span><span>Instrução da Atualização</span></a></li>
+            <li><a class="sidenav__link" href="configuracao-de-parametros.html"><span class="sidenav__num">2.</span><span>Configuração de Parâmetros Específicos</span></a></li>
+            <li>
+              <li class="sidenav__nolink">
+                <span>3.</span>
+                <span>Reforma Tributária</span>
+            </li>
+              <ul class="sidenav__sub">
+                <li>
+                  <a class="sidenav__link" href="impostos-legados.html">
+                    <span class="sidenav__num">3.1.</span>
+                    <span>Impostos Legados</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="sidenav__link" href="simples-nacional-puro.html">
+                    <span class="sidenav__num">3.2.</span>
+                    <span>Simples Nacional Puro</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="sidenav__link" href="simples-nacional-hibrido.html">
+                    <span class="sidenav__num">3.3.</span>
+                    <span>Simples Nacional Híbrido</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="sidenav__link" href="simples-nacional-excesso-de-sublimite.html">
+                    <span class="sidenav__num">3.4.</span>
+                    <span>Simples Nacional Excesso de Sublimite</span>
+                  </a>
+                </li>
+                <li><a class="sidenav__link" href="regime-normal.html"><span class="sidenav__num">3.5.</span><span>Regime Normal</span></a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+    <!-- Fim da tela de Sumario/Sidebar e Menu Hamburguer -->
+
+    <!-- Inicio do Conteúdo Principal -->
+    <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
+
+    <main id="conteudo" class="main" tabindex="-1" data-inert-on-menu>
+      <div class="content-grid has-toc">
+        <article class="doc">
+          <nav class="breadcrumb" aria-label="Trilha de navegação">
+            <ol class="breadcrumb__list">
+              <li><a class="breadcrumb__link" href="../index.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>Início</a></li>
+              <li><span class="breadcrumb__sep" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></span><span aria-current="page">1. Instrução da atualização</span></li>
+            </ol>
+          </nav>
+
+          <header class="page-header">
+            <div class="page-header__eyebrow">
+              <span class="badge badge--outline">Tópico 1</span>
+            </div>
+            <h1>Instrução da Atualização</h1>
+            <p class="lead">Passo a passo para atualizar o InfoRadio para a versão 3.8.154. Execute os passos na ordem apresentada.</p>
+          </header>
+
+          <section>
+            <h2 id="passo-a-passo">Procedimento<a class="heading-anchor" href="#passo-a-passo" aria-hidden="true" tabindex="-1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></a></h2>
+            <ol class="steps" role="list">
+              <li class="is-critical">
+                <h3 class="step__title">Fazer o backup <span class="badge badge--danger">Obrigatório</span></h3>
+                <p>Faça uma cópia de segurança do banco de dados do InfoRadio e da pasta <code>YMNFCOM</code>.</p>
+                <p class="step__hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Faça isto antes de qualquer outro passo.</span></p>
+              </li>
+              <li>
+                <h3 class="step__title">Atualizar o InfoRadio</h3>
+                <p>Atualize o InfoRadio para a versão <code>3.8.154</code>.</p>
+                <p class="step__hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Instalador incluído no pacote: <code>InfoRadio 2017 - 3.8.154.exe</code>.</span></p>
+              </li>
+              <li>
+                <h3 class="step__title">Atualizar o YMNFCOM</h3>
+                <p>Atualize o arquivo YMNFCOM para a versão <code>1.3.3.0</code>.</p>
+                <p class="step__hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Disponível na pasta compactada do pacote de instalação (<code>YMNFCom\YMNFCom.exe</code>).</span></p>
+              </li>
+              <li>
+                <h3 class="step__title">Atualizar os Schemas</h3>
+                <p>Atualize todos os arquivos XSD na pasta NFCOM dentro da pasta <code>Schemas</code>.</p>
+                <p class="step__hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Conforme disponibilizado no pacote de instalação (<code>YMNFCom\Schemas\NFCOM</code>).</span></p>
+              </li>
+              <li>
+                <h3 class="step__title">Incluir o Midas.dll</h3>
+                <p>Inclua o arquivo <code>Midas.dll</code> na raiz da pasta <code>YMNFCOM</code>.</p>
+                <p class="step__hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span>Disponível na pasta de atualização (<code>YMNFCom\midas.dll</code>).</span></p>
+              </li>
+            </ol>
+          </section>
+      </div>
+    </main>
+  </div>
+  <!-- Fim do Conteúdo Principal -->
+
+  <!-- Inicio da Modal de Busca -->
+  <dialog id="search-dialog" class="search-dialog" aria-label="Buscar na documentação">
+    <div class="search-dialog__field">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input type="text" data-search-input role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" aria-label="Buscar na documentação" placeholder="Buscar tópicos, campos, impostos…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+      <button class="search-dialog__close" type="button" data-search-close aria-label="Fechar busca"><kbd>Esc</kbd></button>
+    </div>
+    <div class="search-dialog__body">
+      <p class="search-dialog__group" id="search-label" data-search-label>Tópicos</p>
+      <ul id="search-results" class="search-results" role="listbox" aria-labelledby="search-label" data-search-results></ul>
+      <p class="search-dialog__empty" data-search-empty hidden></p>
+    </div>
+    <div class="search-dialog__footer" aria-hidden="true">
+      <span><kbd>↑</kbd><kbd>↓</kbd> navegar</span>
+      <span><kbd>Enter</kbd> abrir</span>
+      <span><kbd>Esc</kbd> fechar</span>
+    </div>
+    <p class="sr-only" aria-live="polite" data-search-status></p>
+  </dialog>
+  <!-- Fim da Modal de Busca -->
+
+  <div class="sr-only" aria-live="polite" data-live></div>
+</body>
+</html>

@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InfoRadio Cobol 3.8</title>
+  <meta name="description" content="Leia-me do InfoRadio 3.8.154: instrução da atualização, parâmetros específicos e configuração da reforma tributária.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/img/Icone%20do%20InfoRadio.ico" type="image/x-icon">
+  <script>(function(){var d=document.documentElement,t=null;try{t=localStorage.getItem('inforadio-leia-me-tema')}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#09090b':'#ffffff')})();</script>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/indice-busca.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <!-- Inicio do Navbar -->
+  <header class="site-header" data-inert-on-menu>
+    <div class="site-header__inner">
+      <button class="btn btn--ghost btn--icon menu-toggle" type="button" data-sidebar-open aria-controls="sidebar" aria-expanded="false" aria-label="Abrir menu de navegação">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+      </button>
+      <a class="brand" href="index.html" aria-label="InfoRadio — Leia-me 3.8.154, página inicial">
+        <span class="brand__mark brand__mark--logo"><img src="assets/img/logo-inforadio.png" alt="" width="28" height="28"></span>
+        <span class="brand__name">InfoRadio</span>
+      </a>
+      <div class="site-header__actions">
+        <button class="search-trigger" type="button" data-search-open aria-haspopup="dialog" aria-controls="search-dialog" aria-keyshortcuts="Control+K /" aria-label="Buscar na documentação">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span class="search-trigger__label">Buscar na documentação…</span>
+          <kbd data-shortcut>Ctrl K</kbd>
+        </button>
+        <button class="btn btn--ghost btn--icon theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Tema escuro" title="Mudar para o tema escuro">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- Fim do Navbar -->
+
+  <div class="shell">
+    <!-- Inicio da tela de Sumario/Sidebar e Menu Hamburguer -->
+    <aside id="sidebar" class="sidebar" aria-label="Navegação da documentação">
+      <div class="sidebar__header">
+        <a class="brand" href="index.html">
+          <span class="brand__mark brand__mark--logo"><img src="assets/img/logo-inforadio.png" alt="" width="28" height="28"></span>
+          <span class="brand__name">InfoRadio</span>
+        </a>
+        <button class="btn btn--ghost btn--icon" type="button" data-sidebar-close aria-label="Fechar menu de navegação">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="sidebar__scroll">
+        <nav aria-label="Sumário">
+          <ul class="sidenav__list">
+            <li><a class="sidenav__link" href="index.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Início</span></a></li>
+          </ul>
+          <p class="sidenav__title">Sumário</p>
+          <ul class="sidenav__list">
+            <li>
+              <a class="sidenav__link" href="paginas/instrucao-da-atualizacao.html">
+                <span class="sidenav__num">1.</span>
+                <span>Instrução da Atualização</span>
+              </a>
+            </li>
+            <li>
+              <a class="sidenav__link" href="paginas/configuracao-de-parametros.html">
+                <span class="sidenav__num">2.</span>
+                <span>Configuração de Parâmetros Específicos</span>
+              </a>
+           </li>
+            <li class="sidenav__nolink">
+                <span>3.</span>
+                <span>Reforma Tributária</span>
+            </li>
+              <ul class="sidenav__sub">
+                <li>
+                  <a class="sidenav__link" href="paginas/impostos-legados.html">
+                    <span class="sidenav__num">3.1.</span>
+                    <span>Impostos Legados</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="sidenav__link" href="paginas/simples-nacional-puro.html">
+                    <span class="sidenav__num">3.2.</span>
+                    <span>Simples Nacional Puro 
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="sidenav__link" href="paginas/simples-nacional-hibrido.html">
+                    <span class="sidenav__num">3.3.</span>
+                    <span>Simples Nacional Híbrido</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="sidenav__link" href="paginas/simples-nacional-excesso-de-sublimite.html">
+                    <span class="sidenav__num">3.4.</span>
+                    <span>Simples Nacional Excesso de Sublimite</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="sidenav__link" href="paginas/regime-normal.html">
+                    <span class="sidenav__num">3.5.</span><span>Regime Normal</span>
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+    <!-- Fim da tela de Sumario/Sidebar e Menu Hamburguer -->
+    
+    <!-- Inicio do Conteúdo Principal -->
+    <div class="sidebar-backdrop" data-sidebar-backdrop hidden></div>
+    <main id="conteudo" class="main" tabindex="-1" data-inert-on-menu>
+        <div class="content-grid has-toc">
+          <article class="doc">
+            <header class="hero">
+              <h1>Atualização do InfoRadio 3.8.154</h1>
+              <p class="lead">Como atualizar o InfoRadio e o YMNFCOM, quais parâmetros ajustar e como configurar a reforma tributária conforme o regime tributário da empresa.</p>
+              <div class="badge-row">
+                <span class="badge badge--secondary">Leia-me</span>
+                <span class="badge badge--outline">InfoRadio 3.8.154</span>
+                <span class="badge badge--outline">NFCom modelo 62</span>
+                <span class="badge badge--outline">YMNFCOM 1.3.3.0</span>
+              </div>
+            </header>
+            <!-- Inicio da Reforma Tributária na NFCom 62 -->
+            <section>
+              <h2 id="reforma-tributaria">Reforma Tributária na NFCom 62<a class="heading-anchor" href="#reforma-tributaria" aria-hidden="true" tabindex="-1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></a></h2>
+              <p>A Reforma Tributária substitui, aos poucos, os impostos sobre o consumo por um modelo novo. Para quem emite a NFCom modelo 62, o processo de emissão continua o mesmo: o que muda são os impostos informados em cada nota e os parâmetros que o InfoRadio usa para preenchê-los.</p>
+
+              <h3 id="o-que-muda">O que muda nos impostos</h3>
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Hoje (impostos legados)</th>
+                      <th scope="col">Com a reforma</th>
+                      <th scope="col">Esfera</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">PIS e COFINS</th>
+                      <td><strong>CBS</strong> — Contribuição sobre Bens e Serviços</td>
+                      <td>Federal</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">ICMS e ISSQN</th>
+                      <td><strong>IBS</strong> — Imposto sobre Bens e Serviços</td>
+                      <td>Estadual e municipal</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">—</th>
+                      <td><strong>IS</strong> — Imposto Seletivo<span class="cell-note">Não utilizado em emissoras de radiodifusão.</span></td>
+                      <td>Federal</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h3 id="calendario-da-transicao">Calendário da transição</h3>
+              <p>A troca é gradual. Durante a transição, a NFCom traz os impostos legados e os impostos da reforma ao mesmo tempo.</p>
+              <div class="table-wrap">
+                <table class="table">
+                  <thead>
+                    <tr>
+                      <th scope="col">Período</th>
+                      <th scope="col">O que acontece</th>
+                      <th scope="col">Na NFCom 62</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <th scope="row">2026</th>
+                      <td>Ano de teste: a CBS (0,9%) e o IBS (0,1%) são informados na nota, sem aumento da carga. PIS, COFINS e ICMS continuam valendo.</td>
+                      <td>Impostos legados e campos da reforma.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">2027 e 2028</th>
+                      <td>A CBS passa a ser cobrada e substitui PIS e COFINS, que são zerados. O IBS continua com alíquota de teste.</td>
+                      <td>PIS e COFINS zerados; CBS, IBS e ICMS preenchidos.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">2029 a 2032</th>
+                      <td>O ICMS e o ISSQN diminuem a cada ano e o IBS aumenta na mesma proporção.</td>
+                      <td>ICMS e IBS convivem na nota.</td>
+                    </tr>
+                    <tr>
+                      <th scope="row">A partir de 2033</th>
+                      <td>ICMS e ISSQN deixam de existir. Ficam apenas CBS, IBS e IS.</td>
+                      <td>Somente os impostos da reforma.</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h3 id="caminhos-por-regime">Configuração de Cada Regime da Emissora</h3>
+              <p>A combinação do Código do Regime Tributário com o Tipo de Regime IBS/CBS define o status e os impostos usados na NFCom. Selecione o regime para ver o exemplo de preenchimento.</p>
+              <ul class="grid-cards" role="list">
+                <li>
+                  <a class="link-card" href="paginas/simples-nacional-puro.html">
+                    <span class="link-card__top">
+                      <span class="link-card__num">3.2.</span>
+                      <span class="badge badge--success">Ativo</span>
+                    </span>
+                    <span class="link-card__title">Simples Nacional Puro</span>
+                    <span class="link-card__desc">Impostos legados e os impostos da reforma é somente demonstrativo na nota fiscal.</span>
+                    <span class="link-card__foot">
+                      <span class="badge badge--outline">Código Regime Tributário: 1</span>
+                      <span class="badge badge--pending">Tipo de Regime Tributário: 0</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="link-card" href="paginas/simples-nacional-hibrido.html">
+                    <span class="link-card__top">
+                      <span class="link-card__num">3.3.</span>
+                      <span class="badge badge--success">Ativo</span>
+                    </span>
+                    <span class="link-card__title">Simples Nacional Híbrido</span>
+                    <span class="link-card__desc">Impostos legados são valores demonstrativos e os impostos da reforma é somado no total DFe na nota fiscal.</span>
+                    <span class="link-card__foot">
+                      <span class="badge badge--outline">Código Regime Tributário: 1</span>
+                      <span class="badge badge--pending">Tipo de Regime Tributário: 1</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="link-card" href="paginas/simples-nacional-excesso-de-sublimite.html">
+                    <span class="link-card__top">
+                      <span class="link-card__num">3.4.</span>
+                      <span class="badge badge--success">Ativo</span>
+                    </span>
+                    <span class="link-card__title">Simples Nacional Excesso de Sublimite</span>
+                    <span class="link-card__desc">Impostos legados são valores demonstrativos e os impostos da reforma é somado no total DFe na nota fiscal.</span>
+                    <span class="link-card__foot">
+                      <span class="badge badge--outline">Código Regime Tributário: 2</span>
+                      <span class="badge badge--pending">Tipo de Regime Tributário: 1</span>
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a class="link-card" href="paginas/regime-normal.html">
+                    <span class="link-card__top">
+                      <span class="link-card__num">3.5.</span>
+                      <span class="badge badge--success">Ativo</span>
+                    </span>
+                    <span class="link-card__title">Regime Normal</span>
+                    <span class="link-card__desc">Impostos legados são valores demonstrativos e os impostos da reforma é somado no total DFe na nota fiscal.</span>
+                    <span class="link-card__foot">
+                      <span class="badge badge--outline">Código Regime Tributário: 3</span>
+                      <span class="badge badge--pending">Tipo de Regime Tributário: 0</span>
+                    </span>
+                  </a>
+                </li>
+              </ul>
+
+              <h3 id="o-que-importa-para-o-sistema">Detalhes</h3>
+              <ul>
+              <li><b>Quem define os valores das alíquotas e dos códigos CST:</b> O regime tributário da empresa é definido pela contabilidade da emissora de rádio.</li>
+
+              <li><b>Os impostos legados continuam sendo preenchidos:</b> A partir de 2027, os impostos PIS e COFINS serão zerados. O ICMS poderá continuar sendo preenchido até o término do período de transição, em 2032.</li>
+
+              <li><b>No simples nacional puro:</b> os impostos CBS e IBS são apenas demonstrativos e não possuem destaque na nota fiscal. Esses impostos são recolhidos fora do DAS.</li>
+
+              <li><b>Alíquota do IBS do município:</b> Ainda não há alíquota definida.</li>
+
+              <li><b>Alíquota de redução da CBS e do IBS:</b> Ainda não há alíquota de redução definida.</li>
+              </ul>
+            </section>
+            <!-- Fim da Reforma Tributária na NFCom 62 -->
+
+            <!-- Inicio do Mapa da Reforma Tributária -->
+            <section>
+              <h2 id="mapa-da-reforma">Mapa da Reforma Tributária na NFCom 62<a class="heading-anchor" href="#mapa-da-reforma" aria-hidden="true" tabindex="-1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></a></h2>
+              <p>O mapa mostra fluxo de cada etapa da reforma tributária desde de atualização do sistema, à configuração dos parâmetros específicos até a emissão final da NFCOM62.</p>
+
+              <h3 id="fluxo-da-configuracao">Fluxo da configuração</h3>
+              <ol class="steps" role="list">
+                <li class="is-critical">
+                  <h4 class="step__title">Atualizar o sistema <span class="badge badge--danger">Obrigatório</span></h4>
+                  <dl class="kv">
+                    <div class="kv__row">
+                      <dt>Onde</dt>
+                      <dd>1. Instrução da atualização</dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>O que fazer</dt>
+                      <dd>Backup, InfoRadio <code>3.8.154</code>, YMNFCOM <code>1.3.3.0</code>, Schemas da NFCOM e <code>Midas.dll</code>.</dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>Conferir</dt>
+                      <dd>Versões instaladas e Schemas atualizados. Sem eles, a NFCom com os campos da reforma não passa na validação.</dd>
+                    </div>
+                  </dl>
+                </li>
+                <li>
+                  <h4 class="step__title">Definir o regime da empresa</h4>
+                  <dl class="kv">
+                    <div class="kv__row">
+                      <dt>Onde</dt>
+                      <dd>Parâmetros específicos da NFCom</dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>O que fazer</dt>
+                      <dd>Preencher o Código do Regime Tributário e o Tipo de Regime IBS/CBS.</dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>Conferir</dt>
+                      <dd>Conferir se o cliente está configurado o regime tributário correto de acordo informado pela contabilidade da emissora.</dd>
+                    </div>
+                  </dl>
+                </li>
+                <li>
+                  <h4 class="step__title">Ativar a reforma e ajustar a emissão</h4>
+                  <dl class="kv">
+                    <div class="kv__row">
+                      <dt>Onde</dt>
+                      <dd>Parâmetros específicos da NFCom</dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>O que fazer</dt>
+                      <dd>Configurar o Tipo de Ambiente, Número de Série, Forma de Emissão, Tipo de Faturamento e Finalidade de Emissão.</dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>Conferir</dt>
+                      <dd>Conferir se o cliente está configurado os parametros especificos correto de acordo informado pela contabilidade da emissora.</dd>
+                    </div>
+                  </dl>
+                </li>
+                <li>
+                  <h4 class="step__title">Preencher a tributação do serviço</h4>
+                  <dl class="kv">
+                    <div class="kv__row">
+                      <dt>Onde</dt>
+                      <dd><b>Tributação: Reforma tributária + Legados</b></dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>O que fazer</dt>
+                      <dd>Preencher os campos de CST, Classificação Tributária, alíquotas de CBS, IBS, CFOP e ICMS.</dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>Conferir</dt>
+                      <dd>Conferir se os campos de tributação estão preenchidos corretamente, especialmente a Classificação Tributária de acordo informado pela contabilidade da emissora.</dd>
+                    </div>
+                  </dl>
+                </li>
+                <li>
+                  <h4 class="step__title">Emitir e conferir a NFCom <span class="badge badge--info">Recomendado</span></h4>
+                  <dl class="kv">
+                    <div class="kv__row">
+                      <dt>Onde</dt>
+                      <dd>Emissão da NFCom no InfoRadio.</dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>O que fazer</dt>
+                      <dd>Emitir uma nota de teste com Tipo de Ambiente <span class="value">2 - Homologação</span>.</dd>
+                    </div>
+                    <div class="kv__row">
+                      <dt>Conferir</dt>
+                      <dd>Se a nota foi gerada em processo de homologação, mudar para produção e pronto banco de dados do cliente pronto para emitir NFCOM 62.</dd>
+                    </div>
+                  </dl>
+                </li>
+              </ol>
+            </section>
+            <!-- Fim do Mapa da Reforma Tributária -->
+          </article>
+        </div>
+    </main>
+  </div>
+    <!-- Fim do Conteúdo Principal -->
+
+    <!-- Inicio da Modal de Busca -->
+    <dialog id="search-dialog" class="search-dialog" aria-label="Buscar na documentação">
+      <div class="search-dialog__field">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" data-search-input role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results" aria-label="Buscar na documentação" placeholder="Buscar tópicos, campos, impostos…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search">
+        <button class="search-dialog__close" type="button" data-search-close aria-label="Fechar busca"><kbd>Esc</kbd></button>
+      </div>
+      <div class="search-dialog__body">
+        <p class="search-dialog__group" id="search-label" data-search-label>Tópicos</p>
+        <ul id="search-results" class="search-results" role="listbox" aria-labelledby="search-label" data-search-results></ul>
+        <p class="search-dialog__empty" data-search-empty hidden></p>
+      </div>
+      <div class="search-dialog__footer" aria-hidden="true">
+        <span><kbd>↑</kbd><kbd>↓</kbd> navegar</span>
+        <span><kbd>Enter</kbd> abrir</span>
+        <span><kbd>Esc</kbd> fechar</span>
+      </div>
+      <p class="sr-only" aria-live="polite" data-search-status></p>
+    </dialog>
+    <!-- Fim da Modal de Busca -->
+
+  <div class="sr-only" aria-live="polite" data-live></div>
+</body>
+</html>
